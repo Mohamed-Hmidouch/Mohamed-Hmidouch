@@ -1,66 +1,29 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/signature-dark.svg">
-  <img src="assets/signature-light.svg" width="100%" alt="Mohamed Hmidouch, written by the sound bars of two voices in a call">
-</picture>
-
-# I build backends that listen.
-
-I'm Mohamed, a Java backend developer from Tangier, Morocco. I work with Spring Boot, and I add AI where it does a real job.
-
-<a href="https://www.linkedin.com/in/mohamed-hmidouch-7054bb275"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-linkedin-dark.svg"><img src="assets/btn-linkedin-light.svg" height="36" alt="LinkedIn"></picture></a>&nbsp;
-<a href="https://djaj-bladi-front.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-djajbladi-dark.svg"><img src="assets/btn-djajbladi-light.svg" height="36" alt="DjajBladi, live"></picture></a>&nbsp;
-<a href="https://github.com/Mohamed-Hmidouch?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-repos-dark.svg"><img src="assets/btn-repos-light.svg" height="36" alt="All my code"></picture></a>
+<picture><source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/card-phone-dark.svg"><source media="(max-width: 640px)" srcset="assets/card-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/card-dark.svg"><img src="assets/card-light.svg" width="100%" alt="Mohamed Hmidouch, Java backend developer from Tangier, Morocco. A portrait made of pixels, which rearrange to spell 1337 and come back"></picture>
 
 <br>
 
-<p>
-<a href="https://github.com/Mohamed-Hmidouch/recoveryai">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/recover-dark.svg">
-  <img src="assets/recover-light.svg" width="100%" alt="RECOVER IA, from a recorded call to a promise to pay. An agent speaks French, the client answers in darija, and the app proposes a promise: 28 July 2026, 2000 MAD, by bank transfer, waiting for approval">
-</picture>
-</a>
-</p>
+<p><picture><source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/terminal-phone-dark.svg"><source media="(max-width: 640px)" srcset="assets/terminal-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/terminal-dark.svg"><img src="assets/terminal-light.svg" width="100%" align="top" alt="A terminal. Name: Mohamed Hmidouch. Pool: 1337, in C. School: YouCode (UM6P). Builds: Java backends with AI inside. A C program from the pool sorts four words: ai, darija, java, spring"></picture><a href="https://github.com/Mohamed-Hmidouch/recoveryai"><picture><source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/menu-recover-phone-dark.svg"><source media="(max-width: 640px)" srcset="assets/menu-recover-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/menu-recover-dark.svg"><img src="assets/menu-recover-light.svg" width="100%" align="top" alt="1. RECOVER IA: a phone call becomes a promise to pay"></picture></a><a href="https://djaj-bladi-front.vercel.app"><picture><source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/menu-djajbladi-phone-dark.svg"><source media="(max-width: 640px)" srcset="assets/menu-djajbladi-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/menu-djajbladi-dark.svg"><img src="assets/menu-djajbladi-light.svg" width="100%" align="top" alt="2. DjajBladi: a whole poultry farm, live on the web"></picture></a><a href="https://github.com/Mohamed-Hmidouch/AgencyVa"><picture><source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/menu-agencyva-phone-dark.svg"><source media="(max-width: 640px)" srcset="assets/menu-agencyva-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/menu-agencyva-dark.svg"><img src="assets/menu-agencyva-light.svg" width="100%" align="top" alt="3. AgencyVa: a travel agency and its back office"></picture></a><a href="https://www.linkedin.com/in/mohamed-hmidouch-7054bb275"><picture><source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/menu-linkedin-phone-dark.svg"><source media="(max-width: 640px)" srcset="assets/menu-linkedin-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/menu-linkedin-dark.svg"><img src="assets/menu-linkedin-light.svg" width="100%" align="top" alt="4. LinkedIn: talk to me"></picture></a><picture><source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/terminal-end-phone-dark.svg"><source media="(max-width: 640px)" srcset="assets/terminal-end-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/terminal-end-dark.svg"><img src="assets/terminal-end-light.svg" width="100%" align="top" alt="The prompt waits for the next command"></picture></p>
 
-**RECOVER IA** takes a debt-collection call in French, darija or both. It writes down who said what, finds the promise to pay with its amount and date, then waits for a person to approve it.
+<br>
 
-The call never leaves the machine: faster-whisper writes the text, pyannote separates the voices, and Atlas-Chat-9B translates and summarises. The cooperation score comes from plain Python rules, not from the model.
+<p><a href="https://github.com/Mohamed-Hmidouch/recoveryai"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/recover-dark.svg"><img src="assets/recover-light.svg" width="100%" alt="RECOVER IA, from a recorded call to a promise to pay. An agent speaks French, the client answers in darija, and the app proposes a promise: 28 July 2026, 2000 MAD, by bank transfer. A person then approves it"></picture></a></p>
+
+**RECOVER IA** takes a debt-collection call in French, darija or both. It writes down who said what, finds the promise to pay, then waits for a person to approve it. The AI models run locally, so the call never leaves the machine.
 
 I built all three parts: the [orchestrator](https://github.com/Mohamed-Hmidouch/recoveryai) (Spring Boot, RabbitMQ, Keycloak), the [AI worker](https://github.com/Mohamed-Hmidouch/recovery-worker) (Python) and the [console](https://github.com/Mohamed-Hmidouch/recover-front) (Angular).
 
 <br>
 
-<p>
-<a href="https://djaj-bladi-front.vercel.app">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/djajbladi-dark.svg">
-  <img src="assets/djajbladi-light.svg" width="100%" alt="DjajBladi, a poultry farm from chick to sale. The name is spelled in grain, a hen pecks at it, next to the home page of the site">
-</picture>
-</a>
-</p>
+<p><a href="https://djaj-bladi-front.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/djajbladi-dark.svg"><img src="assets/djajbladi-light.svg" width="100%" alt="DjajBladi, a poultry farm from chick to sale. The name is spelled in grain, a hen pecks at it, next to the home page of the site"></picture></a></p>
 
-**DjajBladi** runs a poultry farm. Workers log feed and deaths, vets follow health and vaccines, and the owner sees what each batch costs and earns. Spring Boot and PostgreSQL behind, Next.js in front.
-
-[Open the site](https://djaj-bladi-front.vercel.app) · [API code](https://github.com/Mohamed-Hmidouch/djajBladi) · [Front-end code](https://github.com/Mohamed-Hmidouch/djajBladiFront)
+**DjajBladi** runs a poultry farm. Workers log feed and deaths, vets follow health and vaccines, and the owner sees what each batch costs and earns. [Open the site](https://djaj-bladi-front.vercel.app) · [API code](https://github.com/Mohamed-Hmidouch/djajBladi) · [Front-end code](https://github.com/Mohamed-Hmidouch/djajBladiFront)
 
 <br>
 
-<p>
-<a href="https://github.com/Mohamed-Hmidouch/AgencyVa">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/agencyva-dark.svg">
-  <img src="assets/agencyva-light.svg" width="100%" alt="AgencyVa, a travel site and the back office behind it. The home page shows a road in the High Atlas and the words: Prendre la route, rester longtemps">
-</picture>
-</a>
-</p>
+<p><a href="https://github.com/Mohamed-Hmidouch/AgencyVa"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/agencyva-dark.svg"><img src="assets/agencyva-light.svg" width="100%" alt="AgencyVa, a travel site and the back office behind it. The home page shows a road in the High Atlas and the words: Prendre la route, rester longtemps"></picture></a></p>
 
 **AgencyVa** is the front end of a travel agency, in Angular: a public site for travellers, and a back office for clients, bookings and messages. [See the code](https://github.com/Mohamed-Hmidouch/AgencyVa)
 
 <br>
 
-**What I work with:** Java, Spring Boot, PostgreSQL, RabbitMQ, Python, Angular, Next.js, Docker
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/tangier-dark.svg">
-  <img src="assets/tangier-light.svg" width="100%" alt="Mohamed Hmidouch again, with the Cap Spartel lighthouse of Tangier as the letter I, between the Atlantic and the Mediterranean">
-</picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/tangier-dark.svg"><img src="assets/tangier-light.svg" width="100%" alt="Mohamed Hmidouch again, with the Cap Spartel lighthouse of Tangier as the letter I, between the Atlantic and the Mediterranean"></picture>
